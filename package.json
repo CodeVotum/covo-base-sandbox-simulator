@@ -1,0 +1,32 @@
+{
+  "name": "base-sepolia-sandbox-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sandbox trading simulator for Base Sepolia with AMM and phase-based engine",
+  "scripts": {
+    "build": "hardhat compile",
+    "clean": "rimraf ./artifacts ./cache",
+    "test": "hardhat test",
+    "run:phase": "hardhat run scripts/phaseEngine.ts --network hardhat",
+    "run:phase:baseSepolia": "hardhat run scripts/phaseEngine.ts --network baseSepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.5",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.10",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/chai": "^4.3.11",
+    "@types/mocha": "^10.0.7",
+    "@types/node": "^20.14.2",
+    "chai": "^4.4.1",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.11.1",
+    "hardhat": "^2.22.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3",
+    "rimraf": "^5.0.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
