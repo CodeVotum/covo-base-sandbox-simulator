@@ -1,0 +1,18 @@
+{
+  "phases": [
+    {
+      "name": "Phase 1 - Bootstrap",
+      "budgetUsd": "5000000",
+      "buys": 5,
+      "slippageBps": 50,
+      "tokens": ["TEST", "ALPHA"]
+    },
+    {
+      "name": "Phase 2 - Accumulate",
+      "budgetUsd": "10000000",
+      "buys": 10,
+      "slippageBps": 75,
+      "tokens": ["ALPHA", "TEST"]
+    }
+  ]
+}
